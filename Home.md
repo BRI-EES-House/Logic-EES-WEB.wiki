@@ -1,5 +1,6 @@
 ## 計算可能なファイル
 ファイルの内容を変更する必要なく、実行ボタンを押すことで試算結果が表示されるファイルは以下のとおりです。
+* s02_01_general
 * s04_02_central_heating_system_with_duct
 * s04_03_room_air_conditioner
 * s04_04_ff_type_heating
